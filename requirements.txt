@@ -4,6 +4,7 @@ pyarrow
 requests
 holidays>=0.50
 lightgbm>=4.3
+scikit-learn
 statsforecast>=1.7
 matplotlib
 pytest
