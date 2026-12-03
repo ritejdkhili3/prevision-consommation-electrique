@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy
+pyarrow
+requests
+holidays>=0.50
+lightgbm>=4.3
+statsforecast>=1.7
+matplotlib
+pytest

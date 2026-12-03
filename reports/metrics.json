@@ -1,0 +1,78 @@
+{
+  "2019": {
+    "naïf semaine": {
+      "MAPE_%": 6.12,
+      "RMSE_MW": 4646
+    },
+    "MSTL": {
+      "MAPE_%": 2.7,
+      "RMSE_MW": 2184
+    },
+    "LightGBM": {
+      "MAPE_%": 1.73,
+      "RMSE_MW": 1236,
+      "couverture_intervalle_90%": 0.9,
+      "largeur_moyenne_intervalle_MW": 4179,
+      "entrainement_s": 2.5
+    },
+    "gestionnaire réseau": {
+      "MAPE_%": 1.74,
+      "RMSE_MW": 1181
+    },
+    "pires_jours_LightGBM": {
+      "2019-05-13": 5.4,
+      "2019-02-25": 5.2,
+      "2019-02-26": 4.8,
+      "2019-07-30": 4.5,
+      "2019-03-25": 4.4
+    },
+    "variables_principales": {
+      "conso_retard_24h": 0.688,
+      "conso_retard_168h": 0.142,
+      "conso_meme_heure_moy_semaine": 0.039,
+      "jour_semaine": 0.033,
+      "temperature_lissee_24h": 0.031,
+      "conso_retard_336h": 0.024,
+      "heure": 0.013,
+      "ferie": 0.006
+    }
+  },
+  "2020": {
+    "naïf semaine": {
+      "MAPE_%": 5.53,
+      "RMSE_MW": 4097
+    },
+    "MSTL": {
+      "MAPE_%": 2.67,
+      "RMSE_MW": 1911
+    },
+    "LightGBM": {
+      "MAPE_%": 2.46,
+      "RMSE_MW": 1794,
+      "couverture_intervalle_90%": 0.839,
+      "largeur_moyenne_intervalle_MW": 4122,
+      "entrainement_s": 2.9
+    },
+    "gestionnaire réseau": {
+      "MAPE_%": 1.95,
+      "RMSE_MW": 1303
+    },
+    "pires_jours_LightGBM": {
+      "2020-03-23": 14.1,
+      "2020-03-19": 12.3,
+      "2020-03-24": 12.2,
+      "2020-04-06": 11.5,
+      "2020-04-14": 10.8
+    },
+    "variables_principales": {
+      "conso_retard_24h": 0.685,
+      "conso_retard_168h": 0.144,
+      "conso_meme_heure_moy_semaine": 0.038,
+      "jour_semaine": 0.034,
+      "temperature_lissee_24h": 0.032,
+      "conso_retard_336h": 0.023,
+      "heure": 0.013,
+      "ferie": 0.007
+    }
+  }
+}

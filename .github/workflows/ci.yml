@@ -1,0 +1,31 @@
+name: ci
+on:
+  push:
+    paths-ignore: ["reports/**", "**.md"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Tests
+        run: pytest -q
+      - name: Données (OPSD + Open-Meteo)
+        run: python -m src.prepare
+      - name: Backtest 2019 et 2020
+        run: python -m src.backtest
+      - name: Figures
+        run: python -m src.figures
+      - name: Publier les résultats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/*.json reports/*.png
+          git commit -m "Résultats du backtest [skip ci]" || echo "rien de nouveau"
+          git pull --rebase && git push
