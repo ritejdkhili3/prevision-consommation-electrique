@@ -13,7 +13,7 @@
       "RMSE_MW": 1236,
       "couverture_intervalle_90%": 0.9,
       "largeur_moyenne_intervalle_MW": 4179,
-      "entrainement_s": 2.5
+      "entrainement_s": 1.3
     },
     "gestionnaire réseau": {
       "MAPE_%": 1.74,
@@ -51,7 +51,7 @@
       "RMSE_MW": 1794,
       "couverture_intervalle_90%": 0.839,
       "largeur_moyenne_intervalle_MW": 4122,
-      "entrainement_s": 2.9
+      "entrainement_s": 1.6
     },
     "gestionnaire réseau": {
       "MAPE_%": 1.95,
